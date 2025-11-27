@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartForex AI - تحليل متداول احترافي</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo">🤖 SmartForex AI</div>
+            <div class="subtitle">تحليل احترافي مدعوم بالذكاء الاصطناعي - متداول ذكي مبني على تحليل حقيقي</div>
+        </div>
+
+        <div class="main-content">
+            <div class="controls">
+                <div class="control-group">
+                    <label class="control-label">اختر زوج العملات</label>
+                    <select id="pairSelect">
+                        <!-- Will be populated dynamically -->
+                    </select>
+                </div>
+
+                <div class="control-group">
+                    <label class="control-label">اختر الإطار الزمني</label>
+                    <select id="timeframeSelect">
+                        <option value="1min">🕐 1 دقيقة (1M)</option>
+                        <option value="5min">🕔 5 دقائق (5M)</option>
+                        <option value="15min">🕡 15 دقيقة (15M)</option>
+                        <option value="30min">🕧 30 دقيقة (30M)</option>
+                        <option value="45min">🕚 45 دقيقة (45M)</option>
+                        <option value="1h">🕐 1 ساعة (1H)</option>
+                    </select>
+                </div>
+
+                <button onclick="getPrediction()">تحليل وتنبؤ</button>
+                
+                <div class="status" id="status">جارٍ تحميل الأزواج...</div>
+            </div>
+
+            <div class="results">
+                <div id="predictionResult" class="prediction-box">
+                    <div class="placeholder-text">اختر زوج عملة وإطار زمني وانقر على تحليل وتنبؤ</div>
+                </div>
+                
+                <div id="predictionDetails" class="details hidden">
+                    <!-- Will be populated with analysis details -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="api-footer">
+        <div class="api-controls">
+            <input type="password" id="apiKeyInput" class="api-input" placeholder="أدخل مفتاح Twelve Data API هنا">
+            <button class="api-button" onclick="setApiKey()">تحديث API</button>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
